@@ -84,6 +84,10 @@ nav{
     transition: 1s;
 }
 
+.nav-link{
+    font-size: 1.1rem;
+}
+
 
 h1{
     font-family: "Original Surfer", sans-serif;
